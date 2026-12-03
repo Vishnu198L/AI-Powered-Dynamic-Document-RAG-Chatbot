@@ -1,0 +1,10 @@
+question,expected_keywords,expected_source
+When are performance reviews conducted?,June|December,company_handbook.txt
+What is the minimum internet speed required for remote employees?,50|Mbps,company_handbook.txt
+What are the core collaboration hours?,11|3,company_handbook.txt
+What is the home office equipment reimbursement limit?,500,company_handbook.txt
+What is the professional development reimbursement limit?,1200,company_handbook.txt
+How are performance reviews conducted?,self-assessment|peer feedback|manager evaluation,company_handbook.txt
+When do employees receive written feedback?,five business days,company_handbook.txt
+What is the capital of Japan?,could not find,NONE
+What is the largest planet in the solar system?,could not find,NONE

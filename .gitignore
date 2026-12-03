@@ -1,0 +1,144 @@
+# =====================================
+# Environment Variables and API Keys
+# =====================================
+
+.env
+.env.*
+!.env.example
+
+secrets.toml
+.streamlit/secrets.toml
+
+*.key
+*.pem
+
+
+# =====================================
+# Python Virtual Environment
+# =====================================
+
+venv/
+.venv/
+env/
+ENV/
+
+
+# =====================================
+# Python Cache Files
+# =====================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# =====================================
+# ChromaDB Vector Databases
+# =====================================
+
+VectorStore/chroma_db/
+VectorStore/combined_chroma_db/
+VectorStore/session_databases/
+
+chroma.sqlite3
+chroma.sqlite3-*
+
+
+# =====================================
+# FAISS Vector Database
+# =====================================
+
+VectorStore/faiss_index/
+
+*.faiss
+*.pkl
+
+
+# =====================================
+# Uploaded Documents
+# =====================================
+
+uploads/
+
+
+# =====================================
+# Database Files
+# =====================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+
+# =====================================
+# Private Sample Documents
+# =====================================
+
+Document loader/*.pdf
+Document loader/*.csv
+Document loader/*.txt
+Document loader/*.docx
+Document loader/*.xlsx
+Document loader/*.md
+
+
+# =====================================
+# ZIP and Archive Files
+# =====================================
+
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+
+# =====================================
+# Temporary Files
+# =====================================
+
+*.tmp
+*.temp
+*.bak
+*.log
+
+temp/
+tmp/
+
+
+# =====================================
+# Jupyter Notebook Checkpoints
+# =====================================
+
+.ipynb_checkpoints/
+
+
+# =====================================
+# VS Code and IDE Settings
+# =====================================
+
+.vscode/
+.idea/
+
+
+# =====================================
+# Python Testing and Build Files
+# =====================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+build/
+dist/
+*.egg-info/
+
+
+# =====================================
+# Operating System Files
+# =====================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
